@@ -6,6 +6,7 @@ import jakarta.validation.constraints.Size;
 
 @Entity
 @Table(name = "alumno")
+
 public class Alumno {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
