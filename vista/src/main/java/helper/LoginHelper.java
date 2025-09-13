@@ -6,9 +6,8 @@
 package helper;
 
 
-
-import mx.desarrollo.entity.Usuario;
-import mx.desarrollo.integration.ServiceFacadeLocator;
+import macrocombo.sauap.integration.*;
+import macrocombo.sauap.entity.*;
 
 import java.io.Serializable;
 
@@ -16,13 +15,13 @@ public class LoginHelper implements Serializable {
     
 
     /**
-     * Metodo para hacer login llamara a la instancia de usuarioFacade
-     * @param correo
+     * Metodo para hacer login llamara a la instancia de adminFacade
+     * @param nombre
      * @param password
      * @return 
      */
-    public Usuario Login(String correo, String password){
-        return ServiceFacadeLocator.getInstanceFacadeUsuario().login(password, correo);
+    public Administrador Login(String nombre, String password){
+        return ServiceFacadeLocator.getInstanceFacadeAdministrador().login(password, nombre);
     }
     
     

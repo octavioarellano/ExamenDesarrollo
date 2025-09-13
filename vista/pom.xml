@@ -1,16 +1,13 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
     <modelVersion>4.0.0</modelVersion>
-
     <parent>
-        <groupId>org.example</groupId>
-        <artifactId>desarollo</artifactId>
+        <groupId>macrocombo.sauap</groupId>
+        <artifactId>SAUAP</artifactId>
         <version>1.0-SNAPSHOT</version>
     </parent>
-
     <artifactId>vista</artifactId>
     <packaging>war</packaging>
-
     <name>web Maven Webapp</name>
     <url>http://maven.apache.org</url>
 
@@ -60,9 +57,9 @@
     <dependencies>
         <!-- Jakarta EE API -->
         <dependency>
-            <groupId>jakarta.platform</groupId>
-            <artifactId>jakarta.jakartaee-web-api</artifactId>
-            <version>${jakarta.ee.version}</version>
+            <groupId>jakarta.servlet</groupId>
+            <artifactId>jakarta.servlet-api</artifactId>
+            <version>6.0.0</version>
             <scope>provided</scope>
         </dependency>
 
@@ -98,8 +95,6 @@
         </dependency>
 
 
-
-
         <!-- Weld para CDI -->
         <dependency>
             <groupId>org.jboss.weld.servlet</groupId>
@@ -107,13 +102,13 @@
             <version>5.1.1.Final</version>
         </dependency>
         <dependency>
-            <groupId>org.example</groupId>
+            <groupId>macrocombo.sauap</groupId>
             <artifactId>entidad</artifactId>
             <version>1.0-SNAPSHOT</version>
             <scope>compile</scope>
         </dependency>
         <dependency>
-            <groupId>org.example</groupId>
+            <groupId>macrocombo.sauap</groupId>
             <artifactId>negocio</artifactId>
             <version>1.0-SNAPSHOT</version>
             <scope>compile</scope>
@@ -121,7 +116,7 @@
 
 
         <dependency>
-            <groupId>org.example</groupId>
+            <groupId>macrocombo.sauap</groupId>
             <artifactId>persistencia</artifactId>
             <version>1.0-SNAPSHOT</version>
             <scope>compile</scope>
@@ -133,5 +128,3 @@
         <finalName>web</finalName>
     </build>
 </project>
-
-

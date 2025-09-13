@@ -5,13 +5,14 @@
  */
 package ui;
 
-import helper.LoginHelper;
+import helper.*;
+import jakarta.annotation.ManagedBean;
 import jakarta.annotation.PostConstruct;
 import jakarta.enterprise.context.SessionScoped;
 import jakarta.faces.application.FacesMessage;
 import jakarta.faces.context.FacesContext;
 import jakarta.inject.Named;
-import mx.desarrollo.entity.Usuario;
+import macrocombo.sauap.entity.*;
 
 import java.io.IOException;
 import java.io.Serializable;
@@ -20,7 +21,7 @@ import java.io.Serializable;
 @SessionScoped
 public class LoginBeanUI implements Serializable{
     private LoginHelper loginHelper;
-    private Usuario usuario;
+    private Administrador administrador;
     
     public LoginBeanUI() {
         loginHelper = new LoginHelper();
@@ -32,34 +33,34 @@ public class LoginBeanUI implements Serializable{
      */
     @PostConstruct
     public void init(){
-        usuario= new Usuario();
+        administrador= new Administrador();
     }
 
      public void login() throws IOException{
         String appURL = "/index.xhtml";
-        // los atributos de usuario vienen del xhtml 
-        Usuario us= new Usuario();
+        // los atributos de administrador vienen del xhtml 
+        Administrador us= new Administrador();
         us.setId(0);
-        us = loginHelper.Login(usuario.getCorreo(), usuario.getContrasena());
+        us = loginHelper.Login(administrador.getNombreUsuario(), administrador.getContrasena());
           if(us != null && us.getId()!=null){
-            // asigno el usuario encontrado al usuario de esta clase para que 
+            // asigno el administrador encontrado al administrador de esta clase para que 
             // se muestre correctamente en la pagina de informacion
-            usuario=us;
+            administrador=us;
             FacesContext.getCurrentInstance().getExternalContext().redirect(FacesContext.getCurrentInstance().getExternalContext().getRequestContextPath() + appURL);
         }else{
-            FacesContext.getCurrentInstance().addMessage(null, new FacesMessage(FacesMessage.SEVERITY_WARN, "Usuario o contraseña incorrecta:", "Intente de nuevo"));
+            FacesContext.getCurrentInstance().addMessage(null, new FacesMessage(FacesMessage.SEVERITY_WARN, "Administrador o contraseña incorrecta:", "Intente de nuevo"));
         }
     }
 
     
     /* getters y setters*/
 
-    public Usuario getUsuario() {
-        return usuario;
+    public Administrador getAdministrador() {
+        return administrador;
     }
 
-    public void setUsuario(Usuario usuario) {
-        this.usuario = usuario;
+    public void setAdministrador(Administrador administrador) {
+        this.administrador = administrador;
     }
     
     

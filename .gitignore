@@ -7,6 +7,9 @@
 *.iml
 *.ipr
 
+
+
+
 ### Java ###
 *.class
 *.log
@@ -21,6 +24,9 @@
 *.rar
 hs_err_pid*
 replay_pid*
+
+
+
 
 ### Maven ###
 target/
@@ -60,7 +66,7 @@ build/
 !**/src/main/**/build/
 !**/src/test/**/build/
 
-
+#testtesttesttesttestuuuuuu
 ### VS Code ###
 .vscode/
 

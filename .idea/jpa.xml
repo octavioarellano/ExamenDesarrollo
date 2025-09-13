@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="JpaBuddyIdeaProjectConfig">
-    <option name="reLastEntityCreationPackage" value="entidad/src/main/java/mx/desarrollo/entity" />
-    <option name="reverseEngineeringLastDbConnectionId" value="23267567-9342-4b7c-8fb5-8bcf5e154418" />
+    <option name="reLastEntityCreationPackage" value="entidad/src/main/java/macrocombo/sauap/entity" />
+    <option name="reverseEngineeringLastDbConnectionId" value="c0518f59-889e-4d13-ae7d-301c29a8132d" />
   </component>
 </project>

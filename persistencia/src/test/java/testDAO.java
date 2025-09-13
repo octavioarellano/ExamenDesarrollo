@@ -1,16 +1,15 @@
-import mx.avanti.desarrollo.dao.AlumnoDAO;
-import mx.avanti.desarrollo.persistence.HibernateUtil;
-import mx.desarrollo.entity.Alumno;
+import macrocombo.sauap.dao.ProfesorDAO;
+import macrocombo.sauap.persistence.HibernateUtil;
+import macrocombo.sauap.entity.Profesor;
+
+import java.util.List;
 
 public class testDAO {
-
     public static void main(String[] args) {
-        AlumnoDAO alumnoDAO = new AlumnoDAO(HibernateUtil.getEntityManager());
+        ProfesorDAO profesorDAO = new ProfesorDAO(HibernateUtil.getEntityManager());
 
-
-
-        for (Alumno alumno : alumnoDAO.findAll()) {
-            System.out.println(alumno + "|| id [" + alumno.getId()+ "]");
+        for (Profesor profe : profesorDAO.findAll()) {
+            System.out.println(profe + "|| id [" + profe.getId()+ "]");
         }
     }
 }

@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+        <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+                "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>Registro de Asignaciones</title>
+    <link href="https://fonts.googleapis.com/css?family=Roboto:400&amp;display=swap" rel="stylesheet" type="text/css" />
+    <link href="https://fonts.googleapis.com/css?family=Roboto+Serif:400&amp;display=swap" rel="stylesheet" type="text/css" />
+    <style type="text/css">
+        body {
+            background: #ffffff;
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .header {
+            background: #181020;
+            color: white;
+            padding: 10px 0;
+            text-align: center;
+        }
+        .titulo {
+            font-size: 64px;
+            font-family: 'Roboto Serif', serif;
+            margin: 40px 0;
+        }
+        .nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            background: #181020;
+            padding: 20px 0;
+        }
+        .nav-btn {
+            width: 238px;
+            height: 60px;
+            background: #181020;
+            color: white;
+            font-size: 20px;
+            border: none;
+            border-radius: 17.5px;
+            font-family: 'Roboto', sans-serif;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .main {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 20px;
+        }
+        form {
+            background: white;
+            border-radius: 17.5px;
+            border: 2px #181020 solid;
+            padding: 40px 60px;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+            width: 900px;
+        }
+        .form-row {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+        .form-label {
+            width: 250px;
+            font-size: 20px;
+            color: #181020;
+            text-align: right;
+        }
+        .form-input {
+            flex: 1;
+            height: 40px;
+            font-size: 18px;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+            padding: 0 10px;
+        }
+        /* Botón centrado */
+        .submit-container {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .submit-btn {
+            width: 240px;
+            height: 60px;
+            background: #181020;
+            color: white;
+            font-size: 20px;
+            border: none;
+            border-radius: 17.5px;
+            font-family: 'Roboto', sans-serif;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+<div class="header">
+    <div class="nav">
+        <input class="nav-btn" type="button" value="Home" />
+        <input class="nav-btn" type="button" value="Registrar" />
+        <input class="nav-btn" type="button" value="Consultar" />
+        <input class="nav-btn" type="button" value="Modificar" />
+        <input class="nav-btn" type="button" value="Eliminar" />
+    </div>
+</div>
+<div class="main">
+    <div class="titulo">Registro de Asignaciones</div>
+    <!-- acción relativa: evita problemas si la app está en un contexto distinto -->
+    <form action="registroAsigna" method="post" accept-charset="UTF-8">
+        <div class="form-row">
+            <label class="form-label" for="idAsignacion">ID de asignaci&oacute;n</label>
+            <input class="form-input" type="text" id="idAsignacion" name="idAsignacion" />
+        </div>
+        <div class="form-row">
+            <label class="form-label" for="idProfesor">ID del profesor</label>
+            <input class="form-input" type="text" id="idProfesor" name="idProfesor" />
+        </div>
+        <div class="form-row">
+            <label class="form-label" for="diasClase">D&iacute;as de clase</label>
+            <input class="form-input" type="text" id="diasClase" name="diasClase" />
+        </div>
+        <div class="form-row">
+            <label class="form-label" for="horaInicio">Hora de inicio</label>
+            <input class="form-input" type="time" id="horaInicio" name="horaInicio" />
+        </div>
+        <div class="form-row">
+            <label class="form-label" for="horaFin">Hora de fin</label>
+            <input class="form-input" type="time" id="horaFin" name="horaFin" />
+        </div>
+        <div class="submit-container">
+            <input class="submit-btn" type="submit" value="Registrar" />
+        </div>
+    </form>
+</div>
+</body>
+</html>
